@@ -263,9 +263,9 @@
       }
     },
     {
-      "english": "{lang}-{lang} dictionary in the DICT format",
+      "english": "{lang}-{lang} dictionary in the {format} format",
       "translations": {
-        "it": "dizionario {lang}-{lang} nel formato DICT"
+        "it": "dizionario {lang}-{lang} nel formato {format}"
       }
     },
     {
@@ -275,9 +275,9 @@
       }
     },
     {
-      "english": "This is the {lang}-{lang} dictionary from the FreeDict project. It contains {num} headwords (FreeDict status: {freedict_status}). The DICT format can be used with various dictionary applications.",
+      "english": "This is the {lang}-{lang} dictionary from the FreeDict project. It contains {num} headwords (FreeDict status: {freedict_status}). The {format} format can be used with various dictionary applications.",
       "translations": {
-        "it": "Questo è il dizionario {lang}-{lang} del progetto FreeDict. Contiene {num} voci (stato FreeDict: {freedict_status}). Il formato DICT Può essere usato con varie applicazioni di dizionario."
+        "it": "Questo è il dizionario {lang}-{lang} del progetto FreeDict. Contiene {num} voci (stato FreeDict: {freedict_status}). Il formato {format} può essere usato con varie applicazioni di dizionario."
       }
     },
     {
